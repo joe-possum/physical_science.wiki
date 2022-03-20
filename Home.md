@@ -1,1 +1,1 @@
-* Avogadro's Mole
+* [[Avogadro's Mole]]
